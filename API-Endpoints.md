@@ -50,9 +50,9 @@ ___
 
 또는
 
-// 해당 유저 없음
+// 이미 사용중인 이메일
 {
-    "errorMsg": "Already Exist Email"
+    "errorMsg": "Email already exists"
 }
 ```
 ___
