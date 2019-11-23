@@ -111,9 +111,32 @@ ___
 // 성공시
 {
     "email": "kuvh@live.co.kr",
-    "handwritten": "test",
-    "description": "test",
-    "isPublic": false
+    "handwritten": "sdfdsf22d",
+    "description": "qqq1",
+    "isPublic": false,
+    "items": [
+        {
+            "itemId": 2,
+            "imgKey": "album/df8c0b6d-3f09-44d5-b2c4-b56283364454.png",
+            "title": "test",
+            "description": "test\n",
+            "date": "2019-10-09T15:00:00.000Z"
+        },
+        {
+            "itemId": 3,
+            "imgKey": "album/5f451a33-0ab3-45e4-a8f6-f690aa48a87c.png",
+            "title": "test",
+            "description": "test\n",
+            "date": "2019-10-09T15:00:00.000Z"
+        },
+        {
+            "itemId": 4,
+            "imgKey": "album/afc5d6c1-d051-447b-ba34-fecdca071c89.png",
+            "title": "test",
+            "description": "test\n",
+            "date": "2019-10-09T15:00:00.000Z"
+        }
+    ]
 }
 
 또는
