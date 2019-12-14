@@ -494,3 +494,40 @@ ___
     "errorMsg": "Invalid Token"
 }
 ```
+___
+
+### GET /bookmark/:account
+공개 설정된 Account의 북마크 정보
+
+**응답**
+
+```
+// 성공시
+{
+    "title": "dsfds",
+    "description": "tetsetset",
+    "items": [
+        {
+            "itemId": 10,
+            "title": "구글",
+            "url": "https://www.google.com",
+            "color": "#ababab",
+            "initial": "G"
+        }
+    ]
+}
+
+또는
+
+// 존재하지 않는 Account명
+{
+    "errorMsg": "Account Not Found"
+}
+
+또는
+
+// 비공개 설정된 Account인 경우
+{
+    "errorMsg": "Not a public account"
+}
+```
