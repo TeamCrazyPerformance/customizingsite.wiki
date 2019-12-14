@@ -681,3 +681,28 @@ ___
     "errorMsg": "Invalid Token"
 }
 ```
+___
+
+### GET /calendar/:account
+공개 설정된 Account의 캘린더 정보
+
+**응답**
+
+```
+// 성공시
+{}
+
+또는
+
+// 존재하지 않는 Account명
+{
+    "errorMsg": "Account Not Found"
+}
+
+또는
+
+// 비공개 설정된 Account인 경우
+{
+    "errorMsg": "Not a public account"
+}
+```
