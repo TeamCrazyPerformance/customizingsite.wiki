@@ -737,3 +737,35 @@ ___
     "errorMsg": "Invalid Token"
 }
 ```
+___
+
+### GET /calendar/:account/date/:date
+공개 설정된 Account의 특정 날짜 기준 캘린더 항목 조회
+
+**응답**
+
+```
+// 성공시
+{
+    "items": [
+        {
+            "itemId": 2,
+            "todo": "하아...."
+        }
+    ]
+}
+
+또는
+
+// 존재하지 않는 Account명
+{
+    "errorMsg": "Account Not Found"
+}
+
+또는
+
+// 비공개 설정된 Account인 경우
+{
+    "errorMsg": "Not a public account"
+}
+```
