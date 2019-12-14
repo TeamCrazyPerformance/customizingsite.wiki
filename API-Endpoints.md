@@ -470,7 +470,7 @@ ___
 ```
 ___
 
-### POST /album/:itemId
+### POST /bookmark/:itemId
 북마크 아이템 삭제
 
 **요청 헤더**
