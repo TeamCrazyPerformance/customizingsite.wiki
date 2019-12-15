@@ -796,3 +796,26 @@ ___
     "errorMsg": "Not a public account"
 }
 ```
+___
+
+### GET /portfolio/contact
+
+**응답**
+
+```
+// 성공시
+{
+    "email": "kuvh@live.co.kr",
+    "phone": "010-0000-0000",
+    "github": "https://github.com/KUvH",
+    "blog": "http://blog.kuvh.kr",
+    "isPublic": false
+}
+
+또는
+
+// 유효하지 않은 토큰
+{
+    "errorMsg": "Invalid Token"
+}
+```
