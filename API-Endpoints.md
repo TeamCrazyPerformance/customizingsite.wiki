@@ -111,7 +111,8 @@ ___
 // 성공시
 {
     "email": "kuvh@live.co.kr",
-    "nickname": "KUvH"
+    "nickname": "KUvH",
+    "account": "KUvH"
 }
 
 또는
